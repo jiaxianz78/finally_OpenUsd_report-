@@ -1,0 +1,13 @@
+shelf_tier,slot_idx,asset,packaging,facings,size_m,stock_status
+1,0,Bottle,amber,4,0.08x0.30,ok
+1,1,Bottle,green,4,0.08x0.30,low
+1,2,Bottle,amber,2,0.08x0.30,out
+2,0,Bottle,green,4,0.08x0.30,ok
+2,1,Bottle,amber,2,0.08x0.30,low
+2,2,Bottle,green,4,0.08x0.30,ok
+3,0,Cup,white,4,0.08x0.10,ok
+3,1,Cup,blue,4,0.08x0.10,out
+3,2,Cup,white,2,0.08x0.10,out
+4,0,Cup,blue,2,0.08x0.10,ok
+4,1,Cup,white,4,0.08x0.10,ok
+4,2,Cup,blue,4,0.08x0.10,ok

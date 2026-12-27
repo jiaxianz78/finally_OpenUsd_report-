@@ -1,0 +1,13 @@
+#usda 1.0
+(
+    defaultPrim = "Store"
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+class Xform "_class_Bottle" (prepend references = @../../assets/Bottle/Bottle.usd@)
+{
+}
+class Xform "_class_Cup" (prepend references = @../../assets/Cup/Cup.usd@)
+{
+}
