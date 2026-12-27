@@ -1,0 +1,31 @@
+#usda 1.0
+(
+    defaultPrim = "Cup"
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "Cup" (
+    kind = "component"
+    prepend payload = @./Cup_payload.usd@
+    variants = { string packaging = "white" }
+    prepend variantSets = "packaging"
+)
+{
+variantSet "packaging" = {
+"white" {
+over "mtl" { over "Body" { over "Shader" {
+color3f inputs:diffuseColor = (0.85, 0.85, 0.82)
+}
+}
+}
+}
+"blue" {
+over "mtl" { over "Body" { over "Shader" {
+color3f inputs:diffuseColor = (0.1, 0.25, 0.7)
+}
+}
+}
+}
+}
+}

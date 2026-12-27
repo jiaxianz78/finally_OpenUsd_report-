@@ -1,0 +1,31 @@
+#usda 1.0
+(
+    defaultPrim = "Bottle"
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "Bottle" (prepend references = @./Bottle.geom.usd@)
+{
+def Scope "mtl"
+{
+def Material "Body"
+{
+    token outputs:surface.connect = </Bottle/mtl/Body/Shader.outputs:surface>
+    def Shader "Shader"
+    {
+        uniform token info:id = "UsdPreviewSurface"
+        color3f inputs:diffuseColor = (0.45, 0.22, 0.05)
+        float inputs:roughness = 0.5
+        token outputs:surface
+    }
+}
+}
+over "geom"
+{
+over "Body"
+{
+rel material:binding = </Bottle/mtl/Body>
+}
+}
+}

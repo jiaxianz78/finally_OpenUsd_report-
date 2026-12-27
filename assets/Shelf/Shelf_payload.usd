@@ -1,0 +1,55 @@
+#usda 1.0
+(
+    defaultPrim = "Shelf"
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "Shelf" (prepend references = @./Shelf.geom.usd@)
+{
+def Scope "mtl"
+{
+def Material "Body"
+{
+    token outputs:surface.connect = </Shelf/mtl/Body/Shader.outputs:surface>
+    def Shader "Shader"
+    {
+        uniform token info:id = "UsdPreviewSurface"
+        color3f inputs:diffuseColor = (0.35, 0.25, 0.18)
+        float inputs:roughness = 0.5
+        token outputs:surface
+    }
+}
+}
+over "geom"
+{
+over "Tier1"
+{
+rel material:binding = </Shelf/mtl/Body>
+}
+over "Tier2"
+{
+rel material:binding = </Shelf/mtl/Body>
+}
+over "Tier3"
+{
+rel material:binding = </Shelf/mtl/Body>
+}
+over "Tier4"
+{
+rel material:binding = </Shelf/mtl/Body>
+}
+over "Left"
+{
+rel material:binding = </Shelf/mtl/Body>
+}
+over "Right"
+{
+rel material:binding = </Shelf/mtl/Body>
+}
+over "Back"
+{
+rel material:binding = </Shelf/mtl/Body>
+}
+}
+}

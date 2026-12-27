@@ -1,0 +1,409 @@
+#usda 1.0
+(
+    defaultPrim = "Store"
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+over "Store"
+{
+def Xform "Products"
+{
+def Xform "T1_S0"
+{
+def Xform "F00" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "amber" }
+)
+{
+    double3 xformOp:translate = (-0.5500, 0.1000, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F01" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "amber" }
+)
+{
+    double3 xformOp:translate = (-0.4500, 0.1000, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F02" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "amber" }
+)
+{
+    double3 xformOp:translate = (-0.3500, 0.1000, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F03" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "amber" }
+)
+{
+    double3 xformOp:translate = (-0.2500, 0.1000, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+}
+def Xform "T1_S1"
+{
+def Xform "F00" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "green" }
+)
+{
+    double3 xformOp:translate = (-0.1500, 0.1000, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F01" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "green" }
+)
+{
+    double3 xformOp:translate = (-0.0500, 0.1000, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F02" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "green" }
+)
+{
+    double3 xformOp:translate = (0.0500, 0.1000, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F03" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "green" }
+)
+{
+    double3 xformOp:translate = (0.1500, 0.1000, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+}
+def Xform "T1_S2"
+{
+def Xform "F00" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "amber" }
+)
+{
+    double3 xformOp:translate = (0.3000, 0.1000, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F01" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "amber" }
+)
+{
+    double3 xformOp:translate = (0.5000, 0.1000, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+}
+def Xform "T2_S0"
+{
+def Xform "F00" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "green" }
+)
+{
+    double3 xformOp:translate = (-0.5500, 0.4600, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F01" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "green" }
+)
+{
+    double3 xformOp:translate = (-0.4500, 0.4600, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F02" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "green" }
+)
+{
+    double3 xformOp:translate = (-0.3500, 0.4600, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F03" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "green" }
+)
+{
+    double3 xformOp:translate = (-0.2500, 0.4600, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+}
+def Xform "T2_S1"
+{
+def Xform "F00" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "amber" }
+)
+{
+    double3 xformOp:translate = (-0.1000, 0.4600, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F01" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "amber" }
+)
+{
+    double3 xformOp:translate = (0.1000, 0.4600, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+}
+def Xform "T2_S2"
+{
+def Xform "F00" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "green" }
+)
+{
+    double3 xformOp:translate = (0.2500, 0.4600, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F01" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "green" }
+)
+{
+    double3 xformOp:translate = (0.3500, 0.4600, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F02" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "green" }
+)
+{
+    double3 xformOp:translate = (0.4500, 0.4600, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F03" (
+    prepend inherits = </_class_Bottle>
+    variants = { string packaging = "green" }
+)
+{
+    double3 xformOp:translate = (0.5500, 0.4600, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+}
+def Xform "T3_S0"
+{
+def Xform "F00" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "white" }
+)
+{
+    double3 xformOp:translate = (-0.5500, 0.8200, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F01" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "white" }
+)
+{
+    double3 xformOp:translate = (-0.4500, 0.8200, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F02" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "white" }
+)
+{
+    double3 xformOp:translate = (-0.3500, 0.8200, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F03" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "white" }
+)
+{
+    double3 xformOp:translate = (-0.2500, 0.8200, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+}
+def Xform "T3_S1"
+{
+def Xform "F00" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "blue" }
+)
+{
+    double3 xformOp:translate = (-0.1500, 0.8200, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F01" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "blue" }
+)
+{
+    double3 xformOp:translate = (-0.0500, 0.8200, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F02" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "blue" }
+)
+{
+    double3 xformOp:translate = (0.0500, 0.8200, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F03" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "blue" }
+)
+{
+    double3 xformOp:translate = (0.1500, 0.8200, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+}
+def Xform "T3_S2"
+{
+def Xform "F00" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "white" }
+)
+{
+    double3 xformOp:translate = (0.3000, 0.8200, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F01" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "white" }
+)
+{
+    double3 xformOp:translate = (0.5000, 0.8200, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+}
+def Xform "T4_S0"
+{
+def Xform "F00" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "blue" }
+)
+{
+    double3 xformOp:translate = (-0.5000, 1.1800, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F01" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "blue" }
+)
+{
+    double3 xformOp:translate = (-0.3000, 1.1800, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+}
+def Xform "T4_S1"
+{
+def Xform "F00" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "white" }
+)
+{
+    double3 xformOp:translate = (-0.1500, 1.1800, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F01" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "white" }
+)
+{
+    double3 xformOp:translate = (-0.0500, 1.1800, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F02" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "white" }
+)
+{
+    double3 xformOp:translate = (0.0500, 1.1800, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F03" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "white" }
+)
+{
+    double3 xformOp:translate = (0.1500, 1.1800, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+}
+def Xform "T4_S2"
+{
+def Xform "F00" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "blue" }
+)
+{
+    double3 xformOp:translate = (0.2500, 1.1800, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F01" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "blue" }
+)
+{
+    double3 xformOp:translate = (0.3500, 1.1800, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F02" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "blue" }
+)
+{
+    double3 xformOp:translate = (0.4500, 1.1800, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+def Xform "F03" (
+    prepend inherits = </_class_Cup>
+    variants = { string packaging = "blue" }
+)
+{
+    double3 xformOp:translate = (0.5500, 1.1800, 0.1)
+    float3 xformOp:scale = (1.0000, 1.0000, 1.0000)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+}
+}
+}
+}
