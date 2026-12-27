@@ -1,0 +1,58 @@
+#usda 1.0
+(
+    defaultPrim = "Store"
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+over "Store"
+{
+def Scope "StatusMaterials"
+{
+def Material "low"
+{
+    token outputs:surface.connect = </Store/StatusMaterials/low/Shader.outputs:surface>
+    def Shader "Shader"
+    {
+        uniform token info:id = "UsdPreviewSurface"
+        color3f inputs:diffuseColor = (1.0, 0.65, 0.0)
+        float inputs:roughness = 0.5
+        token outputs:surface
+    }
+}
+def Material "out"
+{
+    token outputs:surface.connect = </Store/StatusMaterials/out/Shader.outputs:surface>
+    def Shader "Shader"
+    {
+        uniform token info:id = "UsdPreviewSurface"
+        color3f inputs:diffuseColor = (0.9, 0.02, 0.02)
+        float inputs:roughness = 0.5
+        token outputs:surface
+    }
+}
+}
+over "Products"
+{
+over "T1_S1" (prepend apiSchemas = ["MaterialBindingAPI"])
+{
+    rel material:binding = </Store/StatusMaterials/low> (bindMaterialAs = "strongerThanDescendants")
+}
+over "T1_S2" (prepend apiSchemas = ["MaterialBindingAPI"])
+{
+    rel material:binding = </Store/StatusMaterials/out> (bindMaterialAs = "strongerThanDescendants")
+}
+over "T2_S1" (prepend apiSchemas = ["MaterialBindingAPI"])
+{
+    rel material:binding = </Store/StatusMaterials/low> (bindMaterialAs = "strongerThanDescendants")
+}
+over "T3_S1" (prepend apiSchemas = ["MaterialBindingAPI"])
+{
+    rel material:binding = </Store/StatusMaterials/out> (bindMaterialAs = "strongerThanDescendants")
+}
+over "T3_S2" (prepend apiSchemas = ["MaterialBindingAPI"])
+{
+    rel material:binding = </Store/StatusMaterials/out> (bindMaterialAs = "strongerThanDescendants")
+}
+}
+}

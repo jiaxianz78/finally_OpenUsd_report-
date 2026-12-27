@@ -1,0 +1,13 @@
+#usda 1.0
+(
+    defaultPrim = "Store"
+    metersPerUnit = 1.0
+    upAxis = "Y"
+    subLayers = [
+        @./04_stock_overlay.usda@,
+        @./03_planogram_placed.usda@,
+        @./02_liquor_catalog.usda@,
+        @./01_shelf_base.usda@,
+    ]
+)
+
